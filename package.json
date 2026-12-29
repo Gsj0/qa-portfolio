@@ -1,0 +1,13 @@
+{
+  "name": "qa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Index of the 18-project QA portfolio, with a link checker that runs in CI",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build-index.mjs",
+    "check": "node scripts/check-links.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
