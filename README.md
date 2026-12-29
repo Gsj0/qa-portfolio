@@ -44,3 +44,6 @@ Most of them share the same shape: no dependencies where possible, `node --test`
 
 - Repository: https://github.com/Gsj0/qa-portfolio
 - Tags: #QA #Testing #Portfolio
+- Write-up: https://dev.to/usifz/eighteen-qa-projects-34-links-and-the-checker-that-keeps-the-index-honest-4012
+- Bluesky: https://bsky.app/profile/usifz.bsky.social/post/3n5sbkjow3s2v
+- X post: pending (X is closed for now)
