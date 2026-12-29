@@ -1,0 +1,110 @@
+[
+  {
+    "n": 1,
+    "repo": "api-testing-postman",
+    "article": null,
+    "proves": "A Postman collection driven by Newman in CI, so a contract change fails the build instead of the customer."
+  },
+  {
+    "n": 2,
+    "repo": "manual-testing-portfolio",
+    "article": null,
+    "proves": "Manual test plans and session notes with evidence per case, in the shape a hiring manager can read."
+  },
+  {
+    "n": 3,
+    "repo": "ui-testing-playwright",
+    "article": "https://dev.to/usifz/what-automating-a-demo-storefront-taught-me-that-manual-testing-missed-3a45",
+    "proves": "Playwright tests over a demo storefront, covering the cart and checkout paths end to end."
+  },
+  {
+    "n": 4,
+    "repo": "api-testing-pytest",
+    "article": "https://dev.to/usifz/the-money-did-not-add-up-what-a-pytest-contract-suite-caught-on-a-practice-api-1knm",
+    "proves": "A pytest contract suite against a practice API: the money did not add up, and the suite said where."
+  },
+  {
+    "n": 5,
+    "repo": "load-testing-k6",
+    "article": "https://dev.to/usifz/300-virtual-users-did-not-break-it-and-that-is-the-honest-result-3pp1",
+    "proves": "A k6 run to 300 virtual users on a test environment, reported honestly when nothing broke."
+  },
+  {
+    "n": 6,
+    "repo": "api-security-checklist",
+    "article": "https://dev.to/usifz/a-security-checklist-is-only-worth-what-its-checks-can-prove-123m",
+    "proves": "The OWASP API Top 10 as checks against a deliberately weak local lab, one test per category."
+  },
+  {
+    "n": 7,
+    "repo": "accessibility-audit",
+    "article": "https://dev.to/usifz/the-cart-nobody-could-reach-an-accessibility-audit-of-a-demo-storefront-pn",
+    "proves": "An accessibility audit of a demo storefront: the cart link no keyboard user could reach."
+  },
+  {
+    "n": 8,
+    "repo": "mobile-testing",
+    "article": "https://dev.to/usifz/the-menu-button-is-20-pixels-what-mobile-testing-catches-that-desktop-misses-4mf",
+    "proves": "Mobile checks that catch what desktop misses: the menu button that is 20 pixels."
+  },
+  {
+    "n": 9,
+    "repo": "data-driven-api-testing",
+    "article": "https://dev.to/usifz/ten-rows-of-data-two-server-errors-what-a-data-driven-api-suite-found-2f5k",
+    "proves": "Ten rows of data through a data-driven API suite, and the two server errors they found."
+  },
+  {
+    "n": 10,
+    "repo": "test-data-generator",
+    "article": "https://dev.to/usifz/my-test-data-generator-failed-its-own-checks-three-times-j45",
+    "proves": "A test data generator that failed its own checks three times before it was allowed to pass."
+  },
+  {
+    "n": 11,
+    "repo": "regression-test-design",
+    "article": "https://dev.to/usifz/the-dumb-regression-strategy-nearly-beat-the-clever-one-hld",
+    "proves": "A regression suite as data: 24 tests, four selection strategies, measured on 14 real changes."
+  },
+  {
+    "n": 12,
+    "repo": "bug-severity-toolkit",
+    "article": "https://dev.to/usifz/severity-is-a-floor-not-a-sum-45k",
+    "proves": "Severity as a floor and priority as a judgement, with a lint for reports nobody could reproduce."
+  },
+  {
+    "n": 13,
+    "repo": "exploratory-sessions",
+    "article": "https://dev.to/usifz/six-sessions-three-findings-and-two-that-were-the-same-look-2dho",
+    "proves": "Six SBTM session sheets with a validator, and a debrief that counts kinds of exploration."
+  },
+  {
+    "n": 14,
+    "repo": "sql-for-testers",
+    "article": "https://dev.to/usifz/null-is-not-unequal-three-sql-checks-i-had-to-fix-50p4",
+    "proves": "Eight SQL data checks that prove they can fail, plus the three wrong versions that missed the defect."
+  },
+  {
+    "n": 15,
+    "repo": "gh-actions-test-matrix",
+    "article": "https://dev.to/usifz/six-test-files-three-shards-and-a-3-win-67e",
+    "proves": "A matrix that plans its shards from measured durations, and the honest 3% that bought."
+  },
+  {
+    "n": 16,
+    "repo": "contract-mock-api",
+    "article": "https://dev.to/usifz/my-mock-api-passed-five-broken-clients-then-failed-all-five-4kal",
+    "proves": "A mock that validates the contract: 0 of 5 broken clients caught when lenient, 5 of 5 when strict."
+  },
+  {
+    "n": 17,
+    "repo": "test-metrics-dashboard",
+    "article": "https://dev.to/usifz/a-995-pass-rate-hid-one-flake-and-a-test-that-eats-half-the-suite-1j5j",
+    "proves": "Metrics from 20 real JUnit runs: the 99.5% pass rate that hid a flake and a slow test."
+  },
+  {
+    "n": 18,
+    "repo": "e2e-api-ui",
+    "article": "https://dev.to/usifz/my-end-to-end-suite-found-the-api-creating-two-orders-from-one-request-1joh",
+    "proves": "An end-to-end suite driving a form flow like a browser, and the API that created two orders from one."
+  }
+]
